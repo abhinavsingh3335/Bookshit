@@ -1,0 +1,42 @@
+.container1 {
+    align-items: center;
+    text-shadow: 20em;
+}
+
+/* .subscribe-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f8f9fa;
+}
+
+.subscribe-box {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+.subscribe-box h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.subscribe-box .form-control {
+    border-radius: 0;
+    border-right: none;
+}
+
+.subscribe-box .btn {
+    border-radius: 0;
+    background-color: #343a40;
+    color: #fff;
+    border: none;
+}
+
+.subscribe-box .btn:hover {
+    background-color: #495057;
+} */
